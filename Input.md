@@ -103,7 +103,7 @@ Refer to section [2](#2-qcmap).
 
 This section describes file type/structure for input file in **Database** tab of the application.
 
-To generate a database, refer to instructions in section [2](#2-qcmap).
+To generate a database, refer to instructions in section [2](#2-qcmap). Only zipped files can be uploaded.
 
 **Note 1:** When generating the database, you are required to give names of all instruments in the batches you submit. It is important that all the instrument names matches to those given as sample names (case insensitive) as this is used to identify which instrument a sample was run from.
 
