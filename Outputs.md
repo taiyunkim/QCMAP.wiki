@@ -14,6 +14,6 @@ Given an input, a summary csv file of all features for corresponding samples are
 
 An example of the output is shown below,
 
-![alt text](../documents/database_screenshots.png)
+![alt text](https://github.com/taiyunkim/QCMAP/blob/master/documents/database_screenshots.png)
 
 The name of the file is specified by the user but the application will require your database to be named as `allFeatures.csv`
